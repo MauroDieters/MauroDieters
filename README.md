@@ -60,6 +60,6 @@ Compared with replay alone, the separate language runs improved Italian F0.5 fro
 
 At **InDomo (WPP)**, I built agents in WPP Open that used brand guidelines to turn campaign briefs into HTML newsletters. On a separate assignment, I used an LLM judge to compare synthetic feedback with interview responses from app users. I also led live client demonstrations and helped teams learn to use the tools.
 
-Through **MyJobbing**, my independent consultancy, I delivered a paid AI workshop for about 12 sales professionals and developed a website policy review prototype. It links findings to annotated screenshots and flags uncertain cases for human review.
+Through **MyJobbing**, my independent AI consultancy, I offer hands-on AI workshops and develop AI pilots for companies, helping teams build practical AI skills and turn business challenges into testable solutions.
 
 Outside of AI, I’m a former competitive triathlete who enjoys padel, cooking and robotics.
