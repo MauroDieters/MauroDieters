@@ -62,6 +62,4 @@ At **InDomo (WPP)**, I built agents in WPP Open that used brand guidelines to tu
 
 Through **MyJobbing**, my independent consultancy, I delivered a paid AI workshop for about 12 sales professionals and developed a website policy review prototype. It links findings to annotated screenshots and flags uncertain cases for human review.
 
-One test exposed a gap in the prototype. A claim passed validation because it cited a real evidence ID, even though the source didn’t support it. That’s the next check I’d add to the review workflow.
-
 Outside of AI, I’m a former competitive triathlete who enjoys padel, cooking and robotics.
